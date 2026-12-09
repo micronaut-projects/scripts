@@ -59,7 +59,7 @@ public class ReadmeBadgeReplacerCommand implements Runnable {
             // Fix the README.md
             var patched = Files.lines(readme.toPath()).map(line -> {
                 if (line.contains("Revved up by Gradle Enterprise")) {
-                    return "[![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://ge.micronaut.io/scans)";
+                    return "[![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://develocity.micronaut.io/scans)";
                 } else {
                     return line;
                 }
